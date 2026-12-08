@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    }
+    .header h1{
+        font-size: 35px;
+        color: #ec4899;
+        text-align: center;
+        padding: 20px;
+    }
+    .header p{
+        font-size: 20px;
+        color: #ec4899;
+        text-align: center;
+    }
+    .bannar{
+        height: 160px;
+        width: 60%;
+        position: relative;
+        margin-left: 280px;
+        border: 0px solid peru;
+        background:linear-gradient(
+              #b54bc5,
+            #783bc1,
+            #c53db7,
+            #fa705e,
+            #30bfc0
+        );
+    }
+    .bannar::before{
+        position: absolute;
+        content: "";
+        height: 40px;
+        width: 60%;
+        left: 160px;
+        background-color: white;
+    }
+    .bannar::after{
+        position: absolute;
+        content: "";
+        height: 40px;
+        width: 60%;
+        left: 160px;
+        bottom: 0px;
+        background: white;
+    }
+    .two{
+        font-size: 18px;
+        text-align: center;
+        line-height: 22px;
+        
+    }
+    .under{
+        text-decoration: underline;
+    }
+    .btn {
+    height: 35px;
+    width: 10%;
+    border: 2px solid gray;
+    color: white;
+    background: #ec4899;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+    margin-left: 45%;
+    margin-top: 15px;
+    }
+    
+</style>
+<body>
+    <div class="main">
+        <div class="header">
+        <h1>Welcome!</h1>
+        <p>placeart oric nulla pellentesque dignissim enim sit.</p>
+        </div>
+
+      <div class="bannar">
+        <div class="circle"></div>
+      </div>
+
+        <p class="two"> Lorem ipsum dolor, sit amet consectetur adipisicing elit.<br>
+            Expedita eligendi nobis autem tempora molestiae quidem<br> 
+            enim unde, quis magni provident nam suscipit. <br>
+            Blanditiis nam magni molestiae, ea repellendus
+            dolore nulla.<br>
+            image from <span class="under">Freepik</span><br>
+            <button class="btn">READ MORE</button></p>
+    </div>
+</body>
+</html>
